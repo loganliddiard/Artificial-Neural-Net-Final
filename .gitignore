@@ -1,0 +1,5 @@
+# Large archives / datasets – DO NOT COMMIT
+*.zip
+*.tar.gz
+cifar_data/
+data/
